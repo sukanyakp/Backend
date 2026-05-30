@@ -13,6 +13,14 @@
 ---
 </div>
 
+## 📊 System Architecture Diagram
+
+<div align="center">
+  <img src="./assets/backend_architecture.png" width="700" alt="TrendWave AI Backend Architecture" />
+</div>
+
+---
+
 ## 🚀 Key Features
 
 *   **Secure Authentication:** Complete registration, login, and profile update system powered by **JWT (JSON Web Tokens)** and **bcryptjs** password hashing.
